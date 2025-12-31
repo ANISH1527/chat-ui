@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Chat UI</title>
+    <link rel="stylesheet" href="task4.css">
+</head>
+<body>
+    <div class="chat-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Chats</h2>
+            </div>
+            <div class="contact-list">
+                <div class="contact active">
+                    <div class="avatar"></div>
+                    <div class="contact-info">
+                        <p class="name">Alex Rivera</p>
+                        <p class="status">Online</p>
+                    </div>
+                </div>
+                <div class="contact">
+                    <div class="avatar"></div>
+                    <div class="contact-info">
+                        <p class="name">Jamie Smith</p>
+                        <p class="status">Away</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-window">
+            <header class="chat-header">
+                <h3>Alex Rivera</h3>
+            </header>
+            
+            <div class="message-area">
+                <div class="message received">
+                    <p>Hey! How's the project going? 🚀</p>
+                    <span class="timestamp">10:45 AM</span>
+                </div>
+                <div class="message sent">
+                    <p>It's going great! Just finished the UI layout.</p>
+                    <span class="timestamp">10:46 AM</span>
+                </div>
+                <div class="message received">
+                    <p>Awesome! Send over a screenshot when you can.</p>
+                    <span class="timestamp">10:47 AM</span>
+                </div>
+            </div>
+
+            <form class="input-area">
+                <input type="text" placeholder="Type a message..." id="msg-input">
+                <button type="submit">Send</button>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
